@@ -31,11 +31,19 @@ Open your terminal inside the ZOO-Project directory and enter the following comm
 ```
 sudo docker-compose up
 ```
+## Last Steps
+To make sure everything works fine execute these commands in the new terminal.
+
+```
+docker exec -it zoo-project _zookernel_1 bash
+cd /usr/lib/cgi-bin
+rm mm
+sed "s:mm/::g" -i /var/www/html/ui/.htaccess
+```
 
 Access the instance by the following links:
 
 ```
 1. MapMint: http://localhost/ui/Dashboard_bs
-
 2. ZOO-Project: localhost
 ```
