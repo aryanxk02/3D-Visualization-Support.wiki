@@ -10,7 +10,7 @@ The first step includes importing the necessary modules, here we use OrbitContro
 
 
 ### Creating the scene
-* In order to be able to display anything with the ThreeJS Library, we have to set up the environment: scene, camera and renderer. 
+In order to be able to display anything with the ThreeJS Library, we have to set up the environment: scene, camera and renderer. 
 
 ### Camera:
 * The PerspectiveCamera involves parameters like Field of View (FOV): It is the extent of the view visible at any moment on the screen. The value here is present in degrees.
@@ -19,7 +19,7 @@ The first step includes importing the necessary modules, here we use OrbitContro
 These values can be tweaked a bit for variation in the performance of applications.
 
 ### Renderer:
-* With the WebGL Renderer instance in the script, the size for the app to be rendered is also set.
+With the WebGL Renderer instance in the script, the size for the app to be rendered is also set.
 
 ### Positioning
 The Camera class is the abstract base class for generating the camera. Through this the user views the rendered models on the browser. This class is not inherited to be called directly so generally PerspectiveCamera or OrthographicCamera is needed.
