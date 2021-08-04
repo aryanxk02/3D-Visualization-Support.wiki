@@ -5,11 +5,11 @@ Out of all the present models on the MapMint 3D viewer homepage, 5 models are bu
 The current version of this library includes WebGL renderer along with WebGPU, SVG and CSS3D renderers. 
 
 ## Setup
-### 1. Importing Modules
+### Importing Modules
 The first step includes importing the necessary modules, here we use OrbitControls, OBJLoader, MTLLoader, GLTFLoader along with ThreeJS for controlling the model views as per the user and loading files of different extensions mainly .obj, .mtl, .gltf respectively.
 
 
-### 2. Creating the scene
+### Creating the scene
 * In order to be able to display anything with the ThreeJS Library, we have to set up the environment: scene, camera and renderer. 
 
 ### Camera:
@@ -21,10 +21,10 @@ These values can be tweaked a bit for variation in the performance of applicatio
 ### Renderer:
 * With the WebGL Renderer instance in the script, the size for the app to be rendered is also set.
 
-### 3. Camera Positioning
+### Positioning
 The Camera class is the abstract base class for generating the camera. Through this the user views the rendered models on the browser. This class is not inherited to be called directly so generally PerspectiveCamera or OrthographicCamera is needed.
 
-### 4. User Controls
+### User Controls
 The OrbitControl module allows the camera to orbit around the target, here the target is the model considered. The parameters include camera and domElement. The first is the camera to be controlled and the latter one is the HTML element for the event listeners: used to detect various mouse and key actions.
 
 * enableDampling: The first is set to True to add inertia, i.e a sense of weight to controls
