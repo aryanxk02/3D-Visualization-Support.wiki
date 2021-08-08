@@ -1,5 +1,5 @@
 # Introduction
-Out of all the present models on the MapMint 3D viewer homepage, 5 models are built completely with ThreeJS library. The main motive of this section is to give a glimpse of experiencing the rendering on 3D models on the user’s webpage. 
+All the present models on the MapMint 3D viewer homepage, are built completely with ThreeJS library. The main motive of this section is to give a glimpse of experiencing the rendering on 3D models on the user’s webpage. 
 
 ## ThreeJS - Multipurpose, cross browser 3D Library for rendering models.
 The current version of this library includes WebGL renderer along with WebGPU, SVG and CSS3D renderers. 
