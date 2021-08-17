@@ -3,7 +3,6 @@
 
 # Report
 ## What did I get done this week?
-have I done this week?
 -	Added Code for developing UI of 3D Viewer.
 -	Worked on loading the preview of existing 3D models on webpage.
 -	Added volumes to the docker-compose file.
