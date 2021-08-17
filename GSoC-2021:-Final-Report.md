@@ -30,8 +30,24 @@ from a modular and user friendly administration interface. Thus users can -
 - Configure and run a cartographic portal
 
 ## Changes throughout the Project
+
 - MapMint Installation with Ansible Scripts:
 Pull Request to adapt change in the r-cran.yml file needed and which is necessary to access the MapMint instance
+
 - Tested the installation on OSGeo Live 13 and Ubuntu 20.04 Operating Systems and created a documentation for the same. [Link](https://github.com/aryanxk02/3D-Visualization-Support/wiki/Set-up-MapMint-Instance) to setting up instance step by step with information on Prerequisites and commands to be followed.
+
 - [Visualization of Models](https://github.com/aryanxk02/3D-Visualization-Support/blob/main/uploads/app.js) - CityGML, imagery, las, json, tileset.json, glb, obj, glTF can be done with Generalized Cesium API script with iON Dashboard.
-- A much easier way with which MapMint instance can be accessed/setup on your machine is by pulling the official Docker Image. [This](https://github.com/aryanxk02/3D-Visualization-Support/wiki/Set-up-MapMint-and-ZOO-Project-with-Docker) documentation enables users to follow the steps needed to achieve the same, including - setting up environemnt, pulling images from Docker Hub, Cloning Repositories and building the images.
+
+- A much easier way with which MapMint instance can be accessed/setup on your machine is by pulling the official Docker Image. This [documentation](https://github.com/aryanxk02/3D-Visualization-Support/wiki/Set-up-MapMint-and-ZOO-Project-with-Docker) enables users to follow the steps needed to achieve the same, including - setting up environemnt, pulling images from Docker Hub, Cloning Repositories followed by Building them.
+
+- I have added code titled - "MapMint 3D viewer" which shows up four Featured Demos on the homepage. These models are completely built on [ThreeJS](https://threejs.org/) considering its efficiency in rendering 3D models of the type - glTF, obj along with mtl format for adding mesh and texture on these models to realistic view purposes. Here's the link to the [source code](https://github.com/aryanxk02/3D-Visualization-Support/tree/main/3D-Support/website).
+
+- The What, How, Why for all the Featured Demos present can be accessed from this documentation I wrote as suggested by Rajat. [Related Link](https://github.com/aryanxk02/3D-Visualization-Support/wiki/Featured-Demos:-ThreeJS) to be followed where the entire setting up of ThreeJS on which the models are developed can be found right from setting up the environment, importing modules, creating scene and its different parameters, etc.
+
+- To accommodate the above changes, volumes under the [docker-compose.yml](https://github.com/aryanxk02/3D-Visualization-Support/blob/main/Ubuntu-20.04/docker-compose.yml) files is added.
+
+
+
+
+- The [Template](https://github.com/aryanxk02/3D-Visualization-Support/blob/main/3D-Support/Source/renderModels.js) which accepts the fetched data from users and loads for the visualization.
+- 
