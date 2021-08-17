@@ -3,7 +3,6 @@
 
 # Report
 ## What did I get done this week?
-have I done this week?
 -	Worked on setting up homepage for loading the 3D TileSet along with Cesium script.
 -	Working on establishing the Zoo Service configuration file.
 -	Had a mentor-meeting where discussion regarding Zoo Services took place.
