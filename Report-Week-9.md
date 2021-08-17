@@ -3,7 +3,6 @@
 
 # Report
 ## What did I get done this week?
-have I done this week?
 -	Completed frontend/UI for MapMint 3D Viewer.
 -	Added Featured Demos.
 -	Successfully rendering the 3D Models on the page.
