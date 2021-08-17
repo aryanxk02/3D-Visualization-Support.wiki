@@ -47,7 +47,5 @@ Created [Pull Request](https://github.com/mapmint/ansible-roles/pull/10) on MapM
 - To accommodate the above changes, volumes under the [docker-compose.yml](https://github.com/aryanxk02/3D-Visualization-Support/blob/main/Ubuntu-20.04/docker-compose.yml) files is added.
 
 
-
-
 - The [Template](https://github.com/aryanxk02/3D-Visualization-Support/blob/main/3D-Support/Source/renderModels.js) which accepts the fetched data from users and loads for the visualization.
 - 
