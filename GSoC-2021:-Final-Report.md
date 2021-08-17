@@ -31,21 +31,27 @@ from a modular and user friendly administration interface. Thus users can -
 
 ## Changes throughout the Project
 
-- MapMint Installation with Ansible Scripts:
-Created [Pull Request](https://github.com/mapmint/ansible-roles/pull/10) on MapMint Ansible Roles to adapt change in the r-cran.yml file needed and which is necessary to access the MapMint instance. 
+- MapMint Installation with Ansible Scripts: Created [Pull Request](https://github.com/mapmint/ansible-roles/pull/10) on MapMint Ansible Roles to adapt change in the r-cran.yml file needed and which is necessary to access the MapMint instance. This PR is in accordance with the ever updating proxy versions of r-cran packages on this site: https://cran.r-project.org/src/contrib/. Earlier the python script [update_r-cran_version.py](https://github.com/mapmint/ansible-roles/blob/gsoc/osgeolive/update_r-cran_version.py) ensured the automation of the newer version of e[0-9].tar.gz and classInt.tar.gz files. 
 
 - Tested the installation on OSGeo Live 13 and Ubuntu 20.04 Operating Systems and created a documentation for the same. [Link](https://github.com/aryanxk02/3D-Visualization-Support/wiki/Set-up-MapMint-Instance) to setting up instance step by step with information on Prerequisites and commands to be followed.
 
-- [Visualization of Models](https://github.com/aryanxk02/3D-Visualization-Support/blob/main/uploads/app.js) - CityGML, imagery, las, json, tileset.json, glb, obj, glTF can be done with Generalized Cesium API script with iON Dashboard.
+- [Visualization of Models](https://github.com/aryanxk02/3D-Visualization-Support/blob/main/uploads/app.js) - imagery, terrain, 3D Buildings , point clouds, photogrammetry datatypes considered as assets, is done with Generalized Cesium API script with iON Dashboard. The supportive formats include but not limited to 3DTiles, glTF, IMAGERY, quantized-mesh, CZML datasets, KML, KMZ, GeoJSON and so on.
 
-- A much easier way with which MapMint instance can be accessed/setup on your machine is by pulling the official Docker Image. This [documentation](https://github.com/aryanxk02/3D-Visualization-Support/wiki/Set-up-MapMint-and-ZOO-Project-with-Docker) enables users to follow the steps needed to achieve the same, including - setting up environemnt, pulling images from Docker Hub, Cloning Repositories followed by Building them.
+- A much easier way with which MapMint instance can be accessed/setup on your machine is by pulling the official Docker Image from Docker Hub. This [documentation](https://github.com/aryanxk02/3D-Visualization-Support/wiki/Set-up-MapMint-and-ZOO-Project-with-Docker) enables users to follow the steps needed to achieve the same, including - setting up environment, pulling images from Docker Hub, cloning Repositories followed by Building the images pulled. This provides an easy mechanism for accessing the instance on the working OS relatively as compared to ansible scripts.
 
-- Added code titled - "MapMint 3D viewer" which shows up four Featured Demos on the homepage. Locally these files don't load considering their dynamic content so a Live Server suits best for this purpose. These models are completely built on [ThreeJS](https://threejs.org/) considering its efficiency in rendering 3D models of the type - glTF, obj along with mtl format for adding mesh and texture on these models to realistic view purposes. Here's the link to the [source code](https://github.com/aryanxk02/3D-Visualization-Support/tree/main/3D-Support/website).
+- Switched to ThreeJS to implement Featured Demos presently which has four different dynamically loaded models. Locally these files don't load because of their dynamic content so a Live Server suits best for this purpose. These models are completely built on [ThreeJS](https://threejs.org/) considering its efficiency in rendering 3D models of various types namely - glTF, obj along with mtl format for adding mesh and texture on these models to realistic view purposes. Here's the link to the [source code](https://github.com/aryanxk02/3D-Visualization-Support/tree/main/3D-Support/website) to refer.
 
-- The What, How, Why for all the Featured Demos present; can be accessed from this documentation I wrote as suggested by Rajat. [Related Link](https://github.com/aryanxk02/3D-Visualization-Support/wiki/Featured-Demos:-ThreeJS) to be followed where the entire setting up of ThreeJS on which the models are developed can be found right from setting up the environment, importing modules, creating scene and its different parameters, etc.
-
-- To accommodate the above changes, volumes under the [docker-compose.yml](https://github.com/aryanxk02/3D-Visualization-Support/blob/main/Ubuntu-20.04/docker-compose.yml) files is added.
+- The What, How, Why for all the Featured Demos present; can be accessed from this documentation I wrote as suggested by Rajat. The [Related Link](https://github.com/aryanxk02/3D-Visualization-Support/wiki/Featured-Demos:-ThreeJS) to be followed where the entire setting up of ThreeJS on which the models are developed can be found right from setting up the environment, importing modules, creating scene along with different parameters involved in the schema, etc.
 
 
-- The [Template](https://github.com/aryanxk02/3D-Visualization-Support/blob/main/3D-Support/Source/renderModels.js) which accepts the fetched data from users and loads for the visualization.
-- 
+- Integrating with MapMint: Implemented a switcher tab after some tweaks inside the codebase and integrated the above necessary changes. This includes making changes to the Skeleton Files present inside templates directory. The skeleton files can be accessed from [here](https://github.com/aryanxk02/3D-Visualization-Support/tree/main/Ubuntu-20.04/skeleton).
+
+- Appended the necessary volumes under [docker-compose.yml](https://github.com/aryanxk02/3D-Visualization-Support/blob/main/Ubuntu-20.04/docker-compose.yml) to store the above changes made inside the codebase. The [visualize_bs.tmpl](https://github.com/aryanxk02/3D-Visualization-Support/blob/main/Ubuntu-20.04/visualize_bs.tmpl) based on cheetah templating system and zoo-services includes the script for the same.
+
+# MapMint before GSoC 2021
+- Capable of processing georeferenced imagery data. Its key highlights corresponding to this project includes the support to rendering GIS data with OpenLayersMap two dimensionally.
+
+## Future Opportunity:
+- What I see from The [Template](https://github.com/aryanxk02/3D-Visualization-Support/blob/main/3D-Support/Source/renderModels.js) is that it needs to access the fetched data with a new volume created inside the docker-compose.yml file. The file should be integrated within the /var/www/index.html location.
+
+## Links:
