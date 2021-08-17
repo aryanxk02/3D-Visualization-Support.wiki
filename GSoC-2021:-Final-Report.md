@@ -32,7 +32,7 @@ from a modular and user friendly administration interface. Thus users can -
 ## Changes throughout the Project
 
 - MapMint Installation with Ansible Scripts:
-Pull Request to adapt change in the r-cran.yml file needed and which is necessary to access the MapMint instance
+Created [Pull Request](https://github.com/mapmint/ansible-roles/pull/10) on MapMint Ansible Roles to adapt change in the r-cran.yml file needed and which is necessary to access the MapMint instance. 
 
 - Tested the installation on OSGeo Live 13 and Ubuntu 20.04 Operating Systems and created a documentation for the same. [Link](https://github.com/aryanxk02/3D-Visualization-Support/wiki/Set-up-MapMint-Instance) to setting up instance step by step with information on Prerequisites and commands to be followed.
 
@@ -42,7 +42,7 @@ Pull Request to adapt change in the r-cran.yml file needed and which is necessar
 
 - I have added code titled - "MapMint 3D viewer" which shows up four Featured Demos on the homepage. These models are completely built on [ThreeJS](https://threejs.org/) considering its efficiency in rendering 3D models of the type - glTF, obj along with mtl format for adding mesh and texture on these models to realistic view purposes. Here's the link to the [source code](https://github.com/aryanxk02/3D-Visualization-Support/tree/main/3D-Support/website).
 
-- The What, How, Why for all the Featured Demos present can be accessed from this documentation I wrote as suggested by Rajat. [Related Link](https://github.com/aryanxk02/3D-Visualization-Support/wiki/Featured-Demos:-ThreeJS) to be followed where the entire setting up of ThreeJS on which the models are developed can be found right from setting up the environment, importing modules, creating scene and its different parameters, etc.
+- The What, How, Why for all the Featured Demos present; can be accessed from this documentation I wrote as suggested by Rajat. [Related Link](https://github.com/aryanxk02/3D-Visualization-Support/wiki/Featured-Demos:-ThreeJS) to be followed where the entire setting up of ThreeJS on which the models are developed can be found right from setting up the environment, importing modules, creating scene and its different parameters, etc.
 
 - To accommodate the above changes, volumes under the [docker-compose.yml](https://github.com/aryanxk02/3D-Visualization-Support/blob/main/Ubuntu-20.04/docker-compose.yml) files is added.
 
