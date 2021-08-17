@@ -48,10 +48,15 @@ from a modular and user friendly administration interface. Thus users can -
 
 - Appended the necessary volumes under [docker-compose.yml](https://github.com/aryanxk02/3D-Visualization-Support/blob/main/Ubuntu-20.04/docker-compose.yml) to store the above changes made inside the codebase. The [visualize_bs.tmpl](https://github.com/aryanxk02/3D-Visualization-Support/blob/main/Ubuntu-20.04/visualize_bs.tmpl) based on cheetah templating system and zoo-services includes the script for the same.
 
-# MapMint before GSoC 2021
+- During the entire GSoC, I encountered multiple unexpected errors while setting up different development environments and writing code. Although stackoverflow and mentor discussion helped overcome the same I kept a track of resolved errors and their corresponding links in a google sheet of whose link can be accessed [here](https://github.com/aryanxk02/3D-Visualization-Support/wiki/GSoC:-Resolved-Error-Links). 
+
+## MapMint before GSoC 2021
 - Capable of processing georeferenced imagery data. Its key highlights corresponding to this project includes the support to rendering GIS data with OpenLayersMap two dimensionally.
 
 ## Future Opportunity:
 - What I see from The [Template](https://github.com/aryanxk02/3D-Visualization-Support/blob/main/3D-Support/Source/renderModels.js) is that it needs to access the fetched data with a new volume created inside the docker-compose.yml file. The file should be integrated within the /var/www/index.html location.
 
-## Links:
+## Related Links:
+- User Wiki Page
+- Project Page
+- 
