@@ -3,7 +3,6 @@
 
 # Report
 ## What did I get done this week?
-have I done this week?
 -	Setup CesiumJS client inside the working Repository
 -	Added volumes under zoo-kernel for loading the template
 -	Created a function for rendering model of 3D format
