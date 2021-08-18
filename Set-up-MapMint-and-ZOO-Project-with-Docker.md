@@ -35,7 +35,7 @@ sudo docker-compose up
 To make sure everything works fine execute these commands in the new terminal.
 
 ```
-docker exec -it zoo-project _zookernel_1 bash
+docker exec -it zoo-project_zookernel_1 bash
 cd /usr/lib/cgi-bin
 rm mm
 sed "s:mm/::g" -i /var/www/html/ui/.htaccess
