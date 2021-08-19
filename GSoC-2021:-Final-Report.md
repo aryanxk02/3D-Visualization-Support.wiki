@@ -54,7 +54,7 @@ from a modular and user friendly administration interface. Thus users can -
 - Capable of processing georeferenced imagery data. Its key highlights corresponding to this project includes the support to rendering GIS data with OpenLayersMap two dimensionally.
 
 ## Future Opportunity:
-- What I see from The [Template](https://github.com/aryanxk02/3D-Visualization-Support/blob/main/3D-Support/Source/renderModels.js) is that it needs to access the fetched data with a new volume created inside the docker-compose.yml file. The file should be integrated within the /var/www/index.html location.
+- What I see from The [Template](https://github.com/aryanxk02/3D-Visualization-Support/blob/main/3D-Support/Source/renderModels.js) is that it needs to access the fetched data with a new volume created inside the docker-compose.yml file. The file should be integrated within the /var/www/html location.
 
 ## Related Links:
 - [User Wiki Page](https://wiki.osgeo.org/wiki/User:Aryankenchappagol)
