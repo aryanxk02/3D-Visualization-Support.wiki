@@ -80,3 +80,4 @@ from a modular and user friendly administration interface. Thus users can -
 - [Report Week 7](https://github.com/aryanxk02/3D-Visualization-Support/wiki/Report-Week-7)
 - [Report Week 8](https://github.com/aryanxk02/3D-Visualization-Support/wiki/Report-Week-8)
 - [Report Week 9](https://github.com/aryanxk02/3D-Visualization-Support/wiki/Report-Week-9)
+- [Report Week 10](https://github.com/aryanxk02/3D-Visualization-Support/wiki/Report-Week-10)
