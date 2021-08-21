@@ -48,12 +48,12 @@ from a modular and user friendly administration interface. Thus users can -
 
 - Switched to ThreeJS to implement Featured Demos presently which has four different dynamically loaded models. Locally these files don't load because of their dynamic content so a Live Server suits best for this purpose. These models are completely built on [ThreeJS](https://threejs.org/) considering its efficiency in rendering 3D models of various types namely - glTF, obj along with mtl format for adding mesh and texture on these models to realistic view purposes. Here's the link to the [source code](https://github.com/aryanxk02/3D-Visualization-Support/tree/main/3D-Support/website) to refer.
 
-- The What, How, Why for all the Featured Demos present; can be accessed from this documentation I wrote as suggested by Rajat. The [Related Link](https://github.com/aryanxk02/3D-Visualization-Support/wiki/Featured-Demos:-ThreeJS) to be followed where the entire setting up of ThreeJS on which the models are developed can be found right from setting up the environment, importing modules, creating scene along with different parameters involved in the schema, etc.
+- The What, How, Why for all the Featured Demos present; can be accessed from this documentation. The [Related Link](https://github.com/aryanxk02/3D-Visualization-Support/wiki/Featured-Demos:-ThreeJS) to be followed where the entire setting up of ThreeJS on which the models are developed can be found right from setting up the environment, importing modules, creating scene along with different parameters involved in the schema, etc.
 
 
 - Integrating with MapMint: Implemented a switcher tab after some tweaks inside the codebase and integrated the above necessary changes. This includes making changes to the Skeleton Files present inside templates directory. The skeleton files can be accessed from [here](https://github.com/aryanxk02/3D-Visualization-Support/tree/main/Ubuntu-20.04/skeleton).
 
-- Appended the necessary volumes under [docker-compose.yml](https://github.com/aryanxk02/3D-Visualization-Support/blob/main/Ubuntu-20.04/docker-compose.yml) to store the above changes made inside the codebase. The [visualize_bs.tmpl](https://github.com/aryanxk02/3D-Visualization-Support/blob/main/Ubuntu-20.04/visualize_bs.tmpl) based on cheetah templating system and zoo-services includes the script for the same.
+- Appended the necessary volumes under [docker-compose.yml](https://github.com/aryanxk02/3D-Visualization-Support/blob/main/Ubuntu-20.04/docker-compose.yml) to store the above changes made inside the codebase. The [visualize_bs.tmpl](https://github.com/aryanxk02/3D-Visualization-Support/blob/main/Ubuntu-20.04/visualize_bs.tmpl) based on cheetah templating system and ZOO-Services includes the script for the same.
 
 - During the entire GSoC, I encountered multiple unexpected errors while setting up different development environments and writing code. Although stackoverflow and mentor discussion helped overcome the same I kept a track of resolved errors and their corresponding links in a google sheet of whose link can be accessed [here](https://github.com/aryanxk02/3D-Visualization-Support/wiki/GSoC:-Resolved-Error-Links). 
 
@@ -69,7 +69,7 @@ from a modular and user friendly administration interface. Thus users can -
 - [MapMint](https://github.com/mapmint/mapmint)
 - [ZOO-Project](https://github.com/ZOO-Project/ZOO-Project)
 - [Google Sheet](https://docs.google.com/spreadsheets/d/1t6MB4tBAMTeJn8DOuCzEXoD_Aa4bZa86CLjAL7yh_WY/edit?usp=sharing)
-
+- [Featured Demos](https://drive.google.com/file/d/1alR6yKINfcxrBJytY8ATRNijDMi_WaLK/view?usp=sharing)
 ## Mailing List Reports
 - [Report Week 1](https://github.com/aryanxk02/3D-Visualization-Support/wiki/Report-Week-1)
 - [Report Week 2](https://github.com/aryanxk02/3D-Visualization-Support/wiki/Report-Week-2)
