@@ -1,10 +1,17 @@
 # Implement 3D Scene Visualization Support using Potree and Integrate with MapMint
 ## Google Summer of Code 2021
-- Student: Aryan Kenchappagol
-- Mentor 1: Gerald Fenoy
-- Mentor 2: Rajat Shinde
-- Organization: OSGeo
-- Developer Community: ZOO-Project
+- **Student** 
+     - Aryan Kenchappagol
+- **Mentors** 
+     - Sittichai Choosumrong
+     - Fenoy Gerald
+     - Venkatesh Raghavan
+     - Rajat Shinde
+     - Samuel Souk aloun 
+- **Organization** 
+     - OSGeo
+- **Developer Community**
+     - ZOO-Project
 
 ## Abstract:
 MapMint is a web-based Geographic Information System (GIS), which is designed to
